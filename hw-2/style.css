@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #1e5a80;
+}
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  text-decoration: none;
+}
+
+.github {
+  border: 2px solid #c79bb7;
+  background-color: #914c78;
+  border-radius: 1000000px;
+  padding: 12px;
+  text-decoration: none;
+}
+.linkedin {
+  border: 2px solid #d7c0b6;
+  background-color: #8a5b45;
+  border-radius: 1000000px;
+  padding: 12px;
+  text-decoration: none;
+}
+.twitter {
+  border: 2px solid #8e93b7;
+  background-color: #4b55a1;
+  border-radius: 1000000px;
+  padding: 12px;
+  text-decoration: none;
+}
+.email {
+  border: 2px solid #92d1bf;
+  background-color: #4bae92;
+  border-radius: 1000000px;
+  padding: 12px;
+  text-decoration: none;
+}
+
+.twitter:hover {
+  transform: scale(1.1);
+}
+.linkedin:hover {
+  transform: scale(1.1);
+}
+.email:hover {
+  transform: scale(1.1);
+}
+.github:hover {
+  transform: scale(1.1);
+}
