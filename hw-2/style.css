@@ -9,7 +9,7 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background: #1e5a80;
+  background: #2a2b52;
 }
 .social-links {
   display: flex;
@@ -19,8 +19,8 @@ body {
 }
 
 .github {
-  border: 2px solid #c79bb7;
-  background-color: #914c78;
+  border: 2px solid #c8a181;
+  background-color: #89664a;
   border-radius: 1000000px;
   padding: 12px;
   text-decoration: none;
@@ -49,13 +49,21 @@ body {
 
 .twitter:hover {
   transform: scale(1.1);
+  border: 2px solid #716c48;
+  background-color: #b4aa5e;
 }
 .linkedin:hover {
   transform: scale(1.1);
+  border: 2px solid #6d2e40;
+  background-color: #b4516d;
 }
 .email:hover {
   transform: scale(1.1);
+  border: 2px solid #283f49;
+  background-color: #75a4ba;
 }
 .github:hover {
   transform: scale(1.1);
+  border: 2px solid #375e7e;
+  background-color: #7699b5;
 }
